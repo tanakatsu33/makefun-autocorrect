@@ -1,0 +1,5 @@
+[![make.fun · u-zeroxfive-funniest-autocorrect-fail-ddf82154](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/tanakatsu33/makefun-autocorrect/rank.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+[![reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/tanakatsu33/makefun-autocorrect/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=u-zeroxfive-funniest-autocorrect-fail-ddf82154)
+
+A one-line entry for the Funniest Autocorrect Fail bounty: a birthday text to Grandma where "homemade human remains" was supposed to be the roast. `main.ts` validates the line and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`).
